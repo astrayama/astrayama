@@ -1,6 +1,6 @@
 ![isa's character sheet banner](panels/banner.svg)
 
-<h1 align="center">✦ isa · polymath ✦</h1>
+<h1 align="center">✦ isa ✦</h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=astrayama&color=ff8fb3&style=flat-square&label=PROFILE+VIEWS" alt="profile views">
