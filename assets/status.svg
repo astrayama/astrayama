@@ -8,20 +8,20 @@
 </defs>
 <text x="24.0" y="82" font-family="Courier New, Courier, monospace" font-size="15" fill="#7c3aad" font-weight="bold">Sprint HP</text>
 <rect x="130" y="68" width="340" height="18" rx="9" fill="#f3e8f7"/>
-<rect x="130" y="68" width="306" height="18" rx="9" fill="url(#bp)"/>
-<text x="484.0" y="82" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">90% · graduation Nov 2026</text>
+<rect x="130" y="68" width="340" height="18" rx="9" fill="url(#bp)"/>
+<text x="484.0" y="82" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">100% · graduated Nov 2026</text>
 <text x="24.0" y="118" font-family="Courier New, Courier, monospace" font-size="15" fill="#7c3aad" font-weight="bold">Mana</text>
 <rect x="130" y="104" width="340" height="18" rx="9" fill="#f3e8f7"/>
 <rect x="130" y="104" width="204" height="18" rx="9" fill="url(#bp)"/>
 <text x="484.0" y="118" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">60% · coffee not required</text>
 <text x="24.0" y="154" font-family="Courier New, Courier, monospace" font-size="15" fill="#7c3aad" font-weight="bold">XP</text>
 <rect x="130" y="140" width="340" height="18" rx="9" fill="#f3e8f7"/>
-<rect x="130" y="140" width="34" height="18" rx="9" fill="url(#bgo)"/>
-<text x="484.0" y="154" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">10% · a few weeks into 28</text>
+<rect x="130" y="140" width="102" height="18" rx="9" fill="url(#bgo)"/>
+<text x="484.0" y="154" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">30% · 3 months into 28</text>
 <text x="24.0" y="190" font-family="Courier New, Courier, monospace" font-size="15" fill="#7c3aad" font-weight="bold">Anime</text>
 <rect x="130" y="176" width="340" height="18" rx="9" fill="#f3e8f7"/>
-<rect x="130" y="176" width="323" height="18" rx="9" fill="url(#bp)"/>
-<text x="484.0" y="190" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">95% · 2,650+ hrs logged</text>
+<rect x="130" y="176" width="289" height="18" rx="9" fill="url(#bp)"/>
+<text x="484.0" y="190" font-family="Courier New, Courier, monospace" font-size="14" fill="#3b2b4a">85% · 2,775+ hrs logged</text>
 <text x="24.0" y="226" font-family="Courier New, Courier, monospace" font-size="15" fill="#7c3aad" font-weight="bold">Quests</text>
 <rect x="130" y="212" width="340" height="18" rx="9" fill="#f3e8f7"/>
 <rect x="130" y="212" width="221" height="18" rx="9" fill="url(#bpu)"/>
